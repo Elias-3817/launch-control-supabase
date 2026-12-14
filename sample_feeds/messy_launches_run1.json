@@ -1,0 +1,198 @@
+{
+  "count": 8,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "slug": "falcon-9-block-5-ussf-321",
+      "net": "2026-12-14T02:10:58Z",
+      "window_start": "2026-12-14T00:11:00Z",
+      "window_end": "2026-12-14T04:11:00Z",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go"
+      },
+      "launch_service_provider": {
+        "id": 121,
+        "name": "SpaceX",
+        "abbrev": "SpX",
+        "type": { "id": 3, "name": "Commercial" },
+        "country": "USA"
+      },
+      "mission": {
+        "name": "USSF-321",
+        "type": "Government/Top Secret",
+        "orbit": { "id": 13, "name": "Polar Orbit", "abbrev": "PO" }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": { "name": "Vandenberg SFB, CA, USA" }
+      },
+      "webcast_live": false,
+      "vid_urls": [
+        { "url": "https://www.youtube.com/watch?v=spacex-ussf321" }
+      ]
+    },
+    {
+      "id": "3f2a9b10-5c44-4d91-9e12-1111aaaa2222",
+      "name": "SLS Block 1 | Artemis II",
+      "slug": "sls-block-1-artemis-ii",
+      "net": "2027-02-01T14:30:00Z",
+      "window_start": "2027-02-01T14:00:00Z",
+      "window_end": "2027-02-01T16:00:00Z",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go"
+      },
+      "launch_service_provider": {
+        "id": 44,
+        "name": "National Aeronautics and Space Administration",
+        "abbrev": "NASA",
+        "type": { "id": 1, "name": "Government" },
+        "country": "USA"
+      },
+      "mission": {
+        "name": "Artemis II",
+        "type": "Human Exploration",
+        "orbit": { "id": 11, "name": "Lunar Flyby", "abbrev": "LO" }
+      },
+      "pad": {
+        "name": "Launch Complex 39B",
+        "location": { "name": "Kennedy Space Center, FL, USA" }
+      },
+      "webcast_live": false,
+      "vid_urls": [
+        { "url": "https://www.youtube.com/watch?v=nasa-artemis2" }
+      ]
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "slug": "haste-blizzard",
+      "net": "2026-12-15T17:30:00Z",
+      "window_start": "2026-12-15T17:30:00Z",
+      "window_end": "2026-12-15T23:15:00Z",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go"
+      },
+      "launch_service_provider": {
+        "id": 147,
+        "name": "Rocket Lab",
+        "abbrev": "RL",
+        "type": { "id": 3, "name": "Commercial" },
+        "country": "USA"
+      },
+      "mission": {
+        "name": "Blizzard",
+        "type": "Government/Top Secret",
+        "orbit": { "id": 15, "name": "Suborbital", "abbrev": "Sub" }
+      },
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2",
+        "location": { "name": "Wallops Flight Facility, Virginia, USA" }
+      },
+      "webcast_live": false,
+      "vid_urls": []
+    },
+    {
+      "id": "7c8e1f04-8b22-4c77-a411-3333cccc4444",
+      "name": "Ariane 62 | Galileo FOC FM29-30",
+      "slug": "ariane-62-galileo-foc-fm29-30",
+      "net": "2027-01-18T09:15:00Z",
+      "window_start": "2027-01-18T09:00:00Z",
+      "window_end": "2027-01-18T11:30:00Z",
+      "status": {
+        "id": 2,
+        "name": "To Be Determined",
+        "abbrev": "TBD"
+      },
+      "launch_service_provider": {
+        "id": 27,
+        "name": "European Space Agency",
+        "abbrev": "ESA",
+        "type": { "id": 2, "name": "Multinational" },
+        "country": "EUR"
+      },
+      "mission": {
+        "name": "Galileo FOC FM29-30",
+        "type": "Navigation",
+        "orbit": { "id": 12, "name": "Medium Earth Orbit", "abbrev": "MEO" }
+      },
+      "pad": {
+        "name": "ELA-4",
+        "location": { "name": "Kourou, French Guiana" }
+      },
+      "webcast_live": false,
+      "vid_urls": [
+        { "url": "https://www.youtube.com/watch?v=esa-ariane62" }
+      ]
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "slug": "falcon-9-block-5-ussf-321",
+      "net": "2026-12-14T02:10:58Z",
+      "window_start": "2026-12-14T00:11:00Z",
+      "window_end": "2026-12-14T04:11:00Z",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go"
+      },
+      "launch_service_provider": {
+        "id": 121,
+        "name": "SpaceX",
+        "abbrev": "SpX",
+        "type": { "id": 3, "name": "Commercial" },
+        "country": "USA"
+      },
+      "mission": {
+        "name": "USSF-321",
+        "type": "Government/Top Secret",
+        "orbit": { "id": 13, "name": "Polar Orbit", "abbrev": "PO" }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": { "name": "Vandenberg SFB, CA, USA" }
+      },
+      "webcast_live": false,
+      "vid_urls": [
+        { "url": "https://www.youtube.com/watch?v=spacex-ussf321" }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Corrupt Payload | Missing ID",
+      "net": "2026-12-19T12:00:00Z",
+      "status": { "id": 1, "name": "Go for Launch", "abbrev": "Go" },
+      "launch_service_provider": { "id": 121, "name": "SpaceX", "abbrev": "SpX" }
+    },
+    {
+      "id": "bad-window-0001",
+      "name": "Falcon 9 Block 5 | Inverted Window",
+      "net": "2026-12-20T12:00:00Z",
+      "window_start": "2026-12-20T12:00:00Z",
+      "window_end": "2026-12-20T08:00:00Z",
+      "status": { "id": 1, "name": "Go for Launch", "abbrev": "Go" },
+      "launch_service_provider": { "id": 121, "name": "SpaceX", "abbrev": "SpX" }
+    },
+    {
+      "id": "bad-url-0002",
+      "name": "Electron | Broken Webcast URL",
+      "net": "2026-12-21T10:00:00Z",
+      "window_start": "2026-12-21T09:30:00Z",
+      "window_end": "2026-12-21T11:30:00Z",
+      "status": { "id": 1, "name": "Go for Launch", "abbrev": "Go" },
+      "launch_service_provider": { "id": 147, "name": "Rocket Lab", "abbrev": "RL" },
+      "vid_urls": [
+        { "url": "not-a-valid-url" }
+      ]
+    }
+  ]
+}
