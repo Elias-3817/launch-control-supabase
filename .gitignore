@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Supabase local scratch
+supabase/.temp/
+supabase/.branches/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
